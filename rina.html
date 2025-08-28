@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furina - Genshin Impact</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #0a0f2d, #132352, #0a0f2d);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: rgba(20, 30, 60, 0.9);
+      border-radius: 20px;
+      width: 400px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      animation: fadeIn 1s ease;
+    }
+
+    .header {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      background: radial-gradient(circle at top, #355dff, #1d1f4e);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .header img {
+      max-height: 250px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .header::after {
+      content: "";
+      position: absolute;
+      top: -50px;
+      left: -50px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(0,200,255,0.3), transparent);
+      animation: rotate 10s linear infinite;
+      z-index: 1;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .name {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .stars {
+      color: gold;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+
+    .tag {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .desc {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .btn {
+      background: rgba(255,255,255,0.1);
+      border: none;
+      border-radius: 10px;
+      padding: 10px 15px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: rgba(255,255,255,0.25);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <img src="https://c4.wallpaperflare.com/wallpaper/592/716/936/furina-genshin-impact-genshin-impact-anime-girls-blue-blouse-hd-wallpaper-preview.jpg" alt="Furina">
+    </div>
+    <div class="content">
+      <div class="name">Furina</div>
+      <div class="stars">★★★★★</div>
+      <div class="tags">
+        <div class="tag">Sword</div>
+        <div class="tag">Fontaine</div>
+        <div class="tag">5★</div>
+        <div class="tag">CRIT Rate</div>
+        <div class="tag">Hydro</div>
+      </div>
+      <div class="desc">
+        Pusat perhatian utama panggung pengadilan, hingga tepuk tangan di penghujung acara terdengar.
+      </div>
+      <div class="buttons">
+        <button class="btn" onclick="showInfo('kisah')">Kisah</button>
+        <button class="btn" onclick="showInfo('suara')">Suara</button>
+        <button class="btn" onclick="showInfo('info')">Informasi Lainnya</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showInfo(type) {
+      if (type === 'kisah') {
+        alert("Kisah Furina: Sang Archon Hydro dari Fontaine yang dikenal penuh karisma dan drama.");
+      } else if (type === 'suara') {
+        alert("Suara Furina: Didubbing oleh aktris Jepang dan Inggris dengan nuansa teatrikal.");
+      } else {
+        alert("Informasi Lainnya: Furina adalah karakter bintang 5 Genshin Impact dengan elemen Hydro.");
+      }
+    }
+  </script>
+</body>
+  </html>
